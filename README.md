@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # Clean Air Market Program Data (CAMPD) Viz Gallery Facility Map
 This repo is for CAMPD's R Shiny App [facility map](https://campd.epa.gov/tools/facility-map/). The app uses lealfet to display a map of facilities that exist in the Clean Air Power Sector Programs database. It also provides users based data on the facility attributes and compliance performance.
 
